@@ -1,0 +1,30 @@
+{
+  "app": "PaxStella",
+  "_comment": "PaxStella 更新通道：客户端只需 PaxStella.exe；安装包通过 GitHub Release 分发，版本信息写入仓库根目录 latest.json",
+  "repo": "LuoDingDang/PaxStella-updates",
+  "tagPrefix": "v",
+  "channel": "stable",
+  "preferMirror": true,
+  "cacheBust": true,
+  "defaultMirror": "https://ghgo.de5.net",
+  "mirrors": [
+    "https://ghgo.de5.net",
+    "https://ghproxy.felicity.land",
+    "https://xsadwsd.kdns.fr",
+    "https://gh-proxy.com",
+    "https://www.gh-proxy.cn/github",
+    "https://fastgit.cc",
+    "https://gh.07150721.xyz",
+    "https://gh.nxnow.top",
+    "https://ghproxy.icu",
+    "https://pull.525301.xyz",
+    "https://ghproxy.net"
+  ],
+  "manifestUrls": [
+    "https://raw.githubusercontent.com/LuoDingDang/PaxStella-updates/main/latest.json",
+    "https://github.com/LuoDingDang/PaxStella-updates/releases/latest/download/latest.json"
+  ],
+  "assetPattern": "{app}_{platform}.{ext}",
+  "requireSignature": false,
+  "publicKey": ""
+}

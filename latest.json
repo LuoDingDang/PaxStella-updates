@@ -4,14 +4,14 @@
   "channel": "stable",
   "tag": "v1.0.0",
   "repo": "LuoDingDang/PaxStella-updates",
-  "published_at": "2026-12-24T16:32:25Z",
+  "published_at": "2026-12-24T16:35:52Z",
   "notes": "PaxStella v1.0.0：首个支持自动检查、下载、校验和自更新的版本",
   "assets": [
     {
       "name": "PaxStella.exe",
       "platform": "any",
       "size": 3185664,
-      "sha256": "2D12FCEBFE49849408B4D0F936C4ACFE5A764D5E3C10E9D6E95C5020C3AE16A1",
+      "sha256": "B7B8B080AB9DBBB3276577078225547DD673BB19B85DFCD7E7C676D259899D98",
       "url": "https://github.com/LuoDingDang/PaxStella-updates/releases/download/v1.0.0/PaxStella.exe"
     }
   ]
